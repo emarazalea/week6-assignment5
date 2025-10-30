@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Haunted Bash Registration</title>
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Creepster&display=swap" rel="stylesheet">
+
+</head>
+<body>
+  <h1>🎃 Haunted Bash RSVP Form</h1>
+  <form id="partyForm">
+    <label for="name">Full Name:</label>
+    <input type="text" id="name" required>
+
+    <label for="email">Email:</label>
+    <input type="email" id="email" required>
+
+    <label for="age">Age:</label>
+    <input type="number" id="age" min="0" max="120">
+
+    <label for="costume">Costume Theme:</label>
+    <select id="costume">
+      <option value="">Choose one</option>
+      <option value="witch">Witch</option>
+      <option value="vampire">Vampire</option>
+      <option value="ghost">Ghost</option>
+      <option value="zombie">Zombie</option>
+    </select>
+
+    <fieldset>
+      <legend>Spooky Add-ons:</legend>
+      <label><input type="checkbox" name="addons" value="fog"> Fog Machine</label>
+      <label><input type="checkbox" name="addons" value="candy"> Extra Candy</label>
+      <label><input type="checkbox" name="addons" value="music"> Haunted Music</label>
+    </fieldset>
+
+    <label>Preferred Time Slot:</label>
+    <label><input type="radio" name="time" value="early"> Early (6–8pm)</label>
+    <label><input type="radio" name="time" value="late"> Late (8–10pm)</label>
+
+    <label for="message">Message to the hosts:</label>
+    <textarea id="message" rows="4"></textarea>
+
+    <label for="photo">Upload Costume Photo:</label>
+    <input type="file" id="photo" accept="image/*">
+
+    <button type="submit">Submit RSVP</button>
+  </form>
+
+  <div id="confirmation"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
